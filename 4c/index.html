@@ -210,7 +210,7 @@ fbq("track","PageView");
   <!-- LINE の外で開いたとき -->
   <div id="cta-web" hidden>
     <div class="btn-wrap"><a class="btn" id="lead" href="https://line.me/R/ti/p/@582xsdpe" target="_blank" rel="noopener">LINEに登録する（無料） →</a></div>
-    <p class="small" style="text-align:center">LINEが開きます。登録だけでも構いません。<br>短い読みものが、週に何度か届きます。<br>無料体験を希望する方は、<br>登録のあと、トークで「個別」と送ってください。</p>
+    <p class="small" style="text-align:center">LINEが開きます。登録だけでも構いません。<br>短い読みものが、ときどき届きます。<br>無料体験を希望する方は、<br>登録のあと、トークで「個別」と送ってください。</p>
   </div>
 
   <div class="qnav"><button class="link" id="retry" type="button">もう一度チェックする</button></div>
@@ -356,7 +356,7 @@ fbq("track","PageView");
       ? '段階を<strong>飛ばして</strong>、先を目指している状態です。<br>差が大きいほど、届かない自分を責めやすく、どこから手をつければいいか見失いやすくなります。<br>この差が本当にあるのか、それとも言葉の上だけなのか。<strong>声で確かめることができます。</strong>'
       : diff === 1
       ? '一つ先の段階を目指している、<strong>順番に沿った目標</strong>です。<br>ただ、言葉で選んだ目標と、本音で目指しているものが同じとは限りません。<strong>声で確かめることができます。</strong>'
-      : 'いまの段階を、確かにしようとしている状態です。<br>ただ、遠慮して目標を低く見積もっていることもあります。本当はどこを目指したいのか。<strong>声で確かめることができます。</strong>';
+      : 'いまの段階を、確かにしようとしている状態です。<br>ただ、遠慮して、控えめな目標を選んでいることもあります。本当はどこを目指したいのか。<strong>声で確かめることができます。</strong>';
     $('rstages').innerHTML = STAGES.map(function (st) {
       var here = st[0] === r.stage, cc = COLOR[st[0]];
       return '<div class="stage' + (st[0] === 'big' ? ' off' : '') + (here ? ' here' : '') + '" style="--c:' + cc[0] + ';--soft:' + cc[1] + '"><b>' + st[1] + '</b><span>' + st[2] + '</span>' + (here ? '<span class="you">▲ いまのあなた</span>' : '') + (st[0] === order[goal] && !here ? '<span class="goal">◇ 目指している段階</span>' : '') + '</div>';
